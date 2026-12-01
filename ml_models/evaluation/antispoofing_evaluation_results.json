@@ -1,0 +1,12 @@
+{
+  "standard": "ISO/IEC 30107-3 Presentation Attack Detection (PAD)",
+  "total_bona_fide_samples": 100,
+  "total_attack_samples": 100,
+  "print_attack_count": 50,
+  "screen_replay_attack_count": 50,
+  "BPCER_percentage": "100.0%",
+  "APCER_percentage": "50.0%",
+  "ACER_percentage": "75.0%",
+  "print_attack_prevention_rate": "0.0%",
+  "screen_replay_prevention_rate": "100.0%"
+}

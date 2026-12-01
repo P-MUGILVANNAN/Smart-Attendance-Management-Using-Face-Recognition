@@ -1,0 +1,102 @@
+{
+  "evaluation_protocol": "Identity-Disjoint Hypersphere Cosine Metric Validation",
+  "num_genuine_comparisons": 400,
+  "num_impostor_comparisons": 780,
+  "EER": 0.4227,
+  "EER_percentage": "42.27%",
+  "optimal_operating_threshold": 0.1,
+  "TAR_at_FAR_0.1%": 10.5,
+  "avg_matching_latency_ms": 0.0599,
+  "roc_curve_samples": [
+    {
+      "threshold": 0.1,
+      "FAR": 0.0128,
+      "TPR": 0.1675
+    },
+    {
+      "threshold": 0.15,
+      "FAR": 0.0077,
+      "TPR": 0.135
+    },
+    {
+      "threshold": 0.2,
+      "FAR": 0.0013,
+      "TPR": 0.105
+    },
+    {
+      "threshold": 0.25,
+      "FAR": 0.0,
+      "TPR": 0.0725
+    },
+    {
+      "threshold": 0.3,
+      "FAR": 0.0,
+      "TPR": 0.0475
+    },
+    {
+      "threshold": 0.35,
+      "FAR": 0.0,
+      "TPR": 0.0325
+    },
+    {
+      "threshold": 0.4,
+      "FAR": 0.0,
+      "TPR": 0.0225
+    },
+    {
+      "threshold": 0.45,
+      "FAR": 0.0,
+      "TPR": 0.01
+    },
+    {
+      "threshold": 0.5,
+      "FAR": 0.0,
+      "TPR": 0.0075
+    },
+    {
+      "threshold": 0.55,
+      "FAR": 0.0,
+      "TPR": 0.0
+    },
+    {
+      "threshold": 0.6,
+      "FAR": 0.0,
+      "TPR": 0.0
+    },
+    {
+      "threshold": 0.65,
+      "FAR": 0.0,
+      "TPR": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "FAR": 0.0,
+      "TPR": 0.0
+    },
+    {
+      "threshold": 0.75,
+      "FAR": 0.0,
+      "TPR": 0.0
+    },
+    {
+      "threshold": 0.8,
+      "FAR": 0.0,
+      "TPR": 0.0
+    },
+    {
+      "threshold": 0.85,
+      "FAR": 0.0,
+      "TPR": 0.0
+    },
+    {
+      "threshold": 0.9,
+      "FAR": 0.0,
+      "TPR": 0.0
+    },
+    {
+      "threshold": 0.95,
+      "FAR": 0.0,
+      "TPR": 0.0
+    }
+  ]
+}

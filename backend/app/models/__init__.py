@@ -1,0 +1,42 @@
+from backend.app.core.database import Base
+from backend.app.models.models import (
+    Role,
+    User,
+    Department,
+    Course,
+    ClassGroup,
+    Student,
+    Faculty,
+    FaceProfile,
+    FaceTemplate,
+    AttendanceSession,
+    AttendanceRecord,
+    RecognitionLog,
+    LivenessLog,
+    Notification,
+    AuditLog,
+    AttendanceCorrection,
+    SystemSetting,
+)
+
+__all__ = [
+    "Base",
+    "Role",
+    "User",
+    "Department",
+    "Course",
+    "ClassGroup",
+    "Student",
+    "Faculty",
+    "FaceProfile",
+    "FaceTemplate",
+    "AttendanceSession",
+    "AttendanceRecord",
+    "RecognitionLog",
+    "LivenessLog",
+    "Notification",
+    "AuditLog",
+    "AttendanceCorrection",
+    "SystemSetting",
+]
+

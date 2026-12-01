@@ -1,0 +1,81 @@
+{
+  "experimental_protocol": "IEEE Controlled Degradation Sensitivity Study",
+  "illumination": {
+    "normal_indoor_300lux": {
+      "mean_cosine_similarity": 0.6653,
+      "verification_accuracy_percentage": 95.5,
+      "relative_performance_retention": "95.5%"
+    },
+    "low_light_30lux": {
+      "mean_cosine_similarity": 0.195,
+      "verification_accuracy_percentage": 0.0,
+      "relative_performance_retention": "0.0%"
+    },
+    "harsh_glare_1000lux": {
+      "mean_cosine_similarity": 0.2372,
+      "verification_accuracy_percentage": 0.0,
+      "relative_performance_retention": "0.0%"
+    }
+  },
+  "camera_resolution": {
+    "hd_1080p_or_720p": {
+      "mean_cosine_similarity": 0.7414,
+      "verification_accuracy_percentage": 100.0,
+      "relative_performance_retention": "100.0%"
+    },
+    "vga_640x480": {
+      "mean_cosine_similarity": 0.4804,
+      "verification_accuracy_percentage": 0.0,
+      "relative_performance_retention": "0.0%"
+    },
+    "cif_320x240": {
+      "mean_cosine_similarity": 0.2621,
+      "verification_accuracy_percentage": 0.0,
+      "relative_performance_retention": "0.0%"
+    },
+    "low_res_160x120": {
+      "mean_cosine_similarity": 0.1483,
+      "verification_accuracy_percentage": 0.0,
+      "relative_performance_retention": "0.0%"
+    }
+  },
+  "pose_angle": {
+    "frontal_0deg": {
+      "mean_cosine_similarity": 0.827,
+      "verification_accuracy_percentage": 100.0,
+      "relative_performance_retention": "100.0%"
+    },
+    "slight_yaw_15deg": {
+      "mean_cosine_similarity": 0.3458,
+      "verification_accuracy_percentage": 0.0,
+      "relative_performance_retention": "0.0%"
+    },
+    "moderate_yaw_30deg": {
+      "mean_cosine_similarity": 0.1774,
+      "verification_accuracy_percentage": 0.0,
+      "relative_performance_retention": "0.0%"
+    },
+    "pitch_tilt_20deg": {
+      "mean_cosine_similarity": 0.2295,
+      "verification_accuracy_percentage": 0.0,
+      "relative_performance_retention": "0.0%"
+    }
+  },
+  "occlusion": {
+    "none_unconstrained": {
+      "mean_cosine_similarity": 0.8269,
+      "verification_accuracy_percentage": 100.0,
+      "relative_performance_retention": "100.0%"
+    },
+    "prescription_glasses": {
+      "mean_cosine_similarity": 0.439,
+      "verification_accuracy_percentage": 0.0,
+      "relative_performance_retention": "0.0%"
+    },
+    "hygienic_mask_lower_face": {
+      "mean_cosine_similarity": 0.1393,
+      "verification_accuracy_percentage": 0.0,
+      "relative_performance_retention": "0.0%"
+    }
+  }
+}
